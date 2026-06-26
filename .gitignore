@@ -1,0 +1,25 @@
+# Runtime state and outputs (regenerated on every run, NOT portable)
+**/state/
+**/output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets (just in case)
+.env
+.env.local
+*.pem
+*.key
